@@ -14,6 +14,6 @@
 
 | 기간 | 소속 | 역할 · 전공 |
 | --- | --- | --- |
-| 2026.06 – 현재 | 오르비랩스 (OrbiLabs) | Software Engineer · 제조 ERP/MES 개발 |
+| 2026.06 – 2026.10 | 오르비랩스 (OrbiLabs) | Software Engineer · 제조 ERP/MES 개발 |
 | 2023.09 – 2026.06 | HS Ad 북미 법인 | Frontend Developer · LG.com 캠페인 페이지 개발 및 운영 |
 | 2016.09 – 2023.05 | New York University | Computer Science |
